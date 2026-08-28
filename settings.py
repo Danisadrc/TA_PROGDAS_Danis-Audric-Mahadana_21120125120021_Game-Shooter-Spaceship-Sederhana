@@ -1,0 +1,9 @@
+class Settings:
+    SCREEN_WIDTH = 800
+    SCREEN_HEIGHT = 600
+    FPS = 60
+    PLAYER_SPEED = 5
+    BULLET_SPEED = 8
+    ENEMY_SPEED = 2
+    SPAWN_RATE = 90
+    NORMAL_COOLDOWN = 300
